@@ -5,6 +5,10 @@
 
 # JAOPCA: Thaumaturge
 
+> **This mod is now built into JAOPCA and no longer needs to be installed.**
+>
+> The Thaumaturge cluster module has been integrated into [JAOPCA](https://www.curseforge.com/minecraft/mc-mods/jaopca) itself. Do not install this mod alongside JAOPCA, as it would generate duplicate items and conflicting recipes.
+
 Adds [JAOPCA](https://www.curseforge.com/minecraft/mc-mods/jaopca) compatibility for [Thaumaturge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge).
 
 Note: The cluster module is automatically generated.
